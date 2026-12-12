@@ -1,12 +1,12 @@
-# Hello, I'm Lucas Maués, from Brazil. 👋🏻
+# Hello, I'm Lucas Maués. 👋🏻
 
 Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
 
 ### Featured Projects
 
 - **[Lucas Maués](https://lucasmaues.com/?utm_source=github)** — Personal portfolio featuring my work, social links, mentorship, and web apps testing tools.
-- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, for the Web and AI, with collaborative curation.
-- **[Talito](https://talito.com.br/?utm_source=github)** — AI platform for Brazilian B2C and B2B financial ecosystem.
+- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, across Web and AI, with collaborative curation.
+- **[Talito](https://talito.com.br/?utm_source=github)** — AI platform for Brazilian B2C and B2B financial ecosystems.
 
 ### Featured Enterprise Experience
 
@@ -19,6 +19,6 @@ Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend
 
 - **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
 - **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
-- **[DEV Community](https://dev.to/lucasm/)** — Technical writer; Awarded the "Top JavaScript Author" badge (2023).
+- **[DEV Community](https://dev.to/lucasm/)** — Technical writer; awarded the "Top JavaScript Author" badge (2023).
 
 **Note:** For contractual reasons, my GitHub profile highlights only open-source and public projects.
