@@ -1,99 +1,24 @@
-# Hello, I'm Lucas Maués 👋🏻
+# Hello, I'm Lucas Maués, from Brazil. 👋🏻
 
-I'm a Brazilian Founder, Tech Lead, and Senior Frontend & AI Engineer. I specialize in banking, leading teams to engineer scalable, mission-critical, and high-impact digital platforms and products.
+Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
 
-### Featured
+### Featured Projects
 
-<table>
-  
-  <tr>
-    <td>
-      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Lucas Maués</b>
-      </a>
-    </td>
-    <td>
-      <p>My personal website</p>
-    </td>
-  </tr>
-
-  <tr>
-    <td>
-      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Aspiral</b>
-      </a>
-    </td>
-    <td>
-      <p>Assistant for the Web and AI</p>
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Talito</b>
-      </a>
-    </td>
-    <td>
-      <p>AI financial platform for Brazil B2C and B2B</p>
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      <a href="https://checktest.dev/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Checktest</b>
-      </a>
-    </td>
-    <td>
-      <p>Testing tool for web apps</p>
-    </td>
-  </tr>
-  
-</table>
+- **[Lucas Maués](https://lucasmaues.com/?utm_source=github)** — Personal portfolio featuring my work, social links, mentorship, and web apps testing tools.
+- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, for the Web and AI, with collaborative curation.
+- **[Talito](https://talito.com.br/?utm_source=github)** — AI platform for Brazilian B2C and B2B financial ecosystem.
 
 ### Featured Enterprise Experience
 
-<ul>
-  <li>
-    <a href="https://www.bancobmg.com.br/?utm_source=lucasmaues.com" target="_blank">
-      Banco Bmg</a> —  Banking products platform, processing millions of BRL in daily transactions.
-  </li>
-  <li>
-    <a href="https://www.globo.com/?utm_source=lucasmaues.com" target="_blank">
-      Globo
-    </a> — Web accessibility for the largest content portal in Brazil, serving millions of users daily. 
-  </li>
-  <li>
-    <a href="https://actdigital.com/?utm_source=lucasmaues.com" target="_blank">
-      act digital
-    </a> — Consultant.
-  </li>
-  <li>
-    <a href="https://younner.com/?utm_source=lucasmaues.com" target="_blank">
-      Younner
-    </a> — E-commerce SaaS platform for a software house.
-  </li>
-</ul>
+- **[Banco Bmg](https://www.bancobmg.com.br/?utm_source=lucasmaues.com)** — Banking products platform processing millions of BRL in daily transactions.
+- **[Globo](https://www.globo.com/?utm_source=lucasmaues.com)** — Web accessibility architecture for Brazil’s largest content portal, serving millions of daily users.
+- **[act digital](https://actdigital.com/?utm_source=lucasmaues.com)** — Frontend engineering and architecture consulting for enterprise digital products.
+- **[Younner](https://younner.com/?utm_source=lucasmaues.com)** — Scalable multi-tenant e-commerce SaaS platform.
 
-### Community
+### Open Source Community
 
-<ul>
-  <li>
-    <a href="https://github.com/mdn/" target="_blank" rel="noopener noreferrer">
-      MDN Web Docs
-    </a> — Contributor.
-  </li>
-  <li>
-    <a href="https://github.com/microsoft/" target="_blank" rel="noopener noreferrer">
-      Microsoft Open Source
-    </a> — Contributor.
-  </li>
-  <li>
-    <a href="https://dev.to/lucasm/" target="_blank" rel="noopener noreferrer">
-      DEV Community
-    </a> — Writer / Awarded "Top JavaScript Author" Badge in 2023.
-  </li>
-</ul>
+- **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
+- **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
+- **[DEV Community](https://dev.to/lucasm/)** — Technical writer; Awarded the "Top JavaScript Author" badge (2023).
 
 **Note:** For contractual reasons, my GitHub profile highlights only open-source and public projects.
