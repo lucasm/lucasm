@@ -1,4 +1,4 @@
-# Hello, I'm Lucas Maués. 👋🏻
+# Hello, I'm Lucas Maués 👋🏻
 
 Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
 
@@ -16,7 +16,7 @@ Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Lucas Maués</b>
       </a>
-      <p>My portfolio featuring work, social links, mentorship, and web apps testing tools.</p>
+      <p>My portfolio with social links, mentorship, and web apps testing tools.</p>
     </td>
   </tr>
   
@@ -30,7 +30,7 @@ Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Talito</b>
       </a>
-      <p>AI platform for Brazilian B2C and B2B financial ecosystems</p>
+      <p>AI financial platform for Brazilian B2C and B2B ecosystems.</p>
     </td>
   </tr>
   
