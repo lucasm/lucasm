@@ -1,6 +1,6 @@
 # Hello, I'm Lucas Maués 👋🏻
 
-Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
+Founder, Tech Lead, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
 
 ### Featured Projects
 
