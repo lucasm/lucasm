@@ -4,11 +4,40 @@ Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend
 
 ### Featured Projects
 
-- **[Lucas Maués](https://lucasmaues.com/?utm_source=github)** — Personal portfolio featuring my work, social links, mentorship, and web apps testing tools.
-- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, across Web and AI, with collaborative curation.
-- **[Talito](https://talito.com.br/?utm_source=github)** — AI platform for Brazilian B2C and B2B financial ecosystems.
+<table>
+  
+  <tr>
+    <td>
+      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64">
+      </a>
+    </td>
+    <td>
+      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Lucas Maués</b>
+      </a>
+      <p>My portfolio featuring work, social links, mentorship, and web apps testing tools.</p>
+    </td>
+  </tr>
+  
+  <tr>
+    <td>
+      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://talito.com.br/icon.svg" height="64" width="64">
+      </a>
+    </td>
+    <td>
+      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Talito</b>
+      </a>
+      <p>AI platform for Brazilian B2C and B2B financial ecosystems</p>
+    </td>
+  </tr>
+  
+  
+</table>
 
-### Featured Enterprise Experience
+### Enterprise Experience
 
 - **[Banco Bmg](https://www.bancobmg.com.br/?utm_source=lucasmaues.com)** — Banking products platform processing millions of BRL in daily transactions.
 - **[Globo](https://www.globo.com/?utm_source=lucasmaues.com)** — Web accessibility architecture for Brazil’s largest content portal, serving millions of daily users.
@@ -17,6 +46,7 @@ Tech Lead, Founder, and Senior Software Engineer with deep expertise in Frontend
 
 ### Open Source Community
 
+- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, across Web and AI, with collaborative curation.
 - **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
 - **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
 - **[DEV Community](https://dev.to/lucasm/)** — Technical writer; awarded the "Top JavaScript Author" badge (2023).
