@@ -1,30 +1,39 @@
-# Hello, I'm Lucas Maués 👋🏻
+# Hello 👋🏻
 
-Founder, Tech Lead, and Senior Software Engineer with deep expertise in Frontend architecture, AI, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
+I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer with deep expertise in Frontend architecture, AI engineering, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
 
 ### Featured Projects
 
 <table>
-  
+  <tr>
+  <td width="33.333%">
+      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
+      </a>
+    </td>
+    <td width="33.333%">
+      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
+      </a>
+    </td>
+    <td width="33.333%">
+      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://talito.com.br/icon.svg" height="64" width="64" alt="Talito">
+      </a>
+    </td>
+  </tr>
   <tr>
     <td>
-      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64">
+      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Aspiral</b>
       </a>
+      <p>Open-source search and discovery assistant powered by AI, Web, and community-curated sources.<p>
     </td>
     <td>
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Lucas Maués</b>
       </a>
-      <p>My portfolio with social links, mentorship, and web apps testing tools.</p>
-    </td>
-  </tr>
-  
-  <tr>
-    <td>
-      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://talito.com.br/icon.svg" height="64" width="64">
-      </a>
+      <p>My portfolio featuring work, social links, mentorship, and free web tools.</p>
     </td>
     <td>
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
@@ -33,8 +42,6 @@ Founder, Tech Lead, and Senior Software Engineer with deep expertise in Frontend
       <p>AI financial platform for Brazilian B2C and B2B ecosystems.</p>
     </td>
   </tr>
-  
-  
 </table>
 
 ### Enterprise Experience
