@@ -8,7 +8,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
   <tr>
   <td width="33.333%">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Aspiral">
+        <img src="https://aspiral.app/icon.svg?v=4" height="64" width="64" alt="Aspiral">
       </a>
     </td>
     <td width="33.333%">
