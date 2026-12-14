@@ -6,7 +6,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
 
 <table>
   <tr>
-  <td width="33.333%">
+    <td width="33.333%">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <img src="https://aspiral.app/icon.svg?v=4" height="64" width="64" alt="Aspiral">
       </a>
@@ -18,24 +18,24 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
     </td>
     <td width="33.333%">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://talito.com.br/icon.svg" height="64" width="64" alt="Talito">
+        <img src="https://talito.com.br/icon.svg?v=4" height="64" width="64" alt="Talito">
       </a>
     </td>
   </tr>
   <tr>
-    <td>
+    <td valign="top">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Aspiral</b>
       </a>
-      <p>Open-source AI assistant for a free and decentralized Web.<p>
+      <p>Open-source AI assistant for a free and decentralized Web.</p>
     </td>
-    <td>
+    <td valign="top">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Lucas Maués</b>
       </a>
       <p>My portfolio featuring work, social links, mentorship, and free web tools.</p>
     </td>
-    <td>
+    <td valign="top">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Talito</b>
       </a>
