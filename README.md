@@ -8,7 +8,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
   <tr>
     <td width="80" align="center" valign="middle">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://aspiral.app/icon-gray.svg?v=4" height="48" width="48" alt="Aspiral">
+        <img src="https://aspiral.app/icon-gray.svg?v=4" height="64" width="64" alt="Aspiral">
       </a>
     </td>
     <td valign="middle">
@@ -21,7 +21,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
   <tr>
     <td width="80" align="center" valign="middle">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://lucasmaues.com/icon.svg?v=4" height="48" width="48" alt="Lucas Maués">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
       </a>
     </td>
     <td valign="middle">
@@ -34,7 +34,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
   <tr>
     <td width="80" align="center" valign="middle">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://talito.com.br/icon.svg?v=4" height="48" width="48" alt="Talito">
+        <img src="https://talito.com.br/icon.svg?v=4" height="64" width="64" alt="Talito">
       </a>
     </td>
     <td valign="middle">
