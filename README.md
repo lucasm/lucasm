@@ -7,8 +7,8 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
 <table>
   <tr>
   <td width="33.333%">
-      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
+      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Aspiral">
       </a>
     </td>
     <td width="33.333%">
@@ -27,7 +27,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Aspiral</b>
       </a>
-      <p>Open-source search and discovery assistant powered by AI, Web, and community-curated sources.<p>
+      <p>Open-source AI assistant for a free and decentralized Web.<p>
     </td>
     <td>
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
@@ -53,7 +53,6 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
 
 ### Open Source Community
 
-- **[Aspiral](https://aspiral.app/?utm_source=github)** — Open source search and content discovery assistant, across Web and AI, with collaborative curation.
 - **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
 - **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
 - **[DEV Community](https://dev.to/lucasm/)** — Technical writer; awarded the "Top JavaScript Author" badge (2023).
