@@ -51,7 +51,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
 - **[act digital](https://actdigital.com/?utm_source=lucasmaues.com)** — Frontend engineering and architecture consulting for enterprise digital products.
 - **[Younner](https://younner.com/?utm_source=lucasmaues.com)** — Scalable multi-tenant e-commerce SaaS platform.
 
-### Open Source Community
+### Community
 
 - **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
 - **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
