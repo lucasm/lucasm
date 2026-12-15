@@ -1,43 +1,41 @@
-# Hello 👋🏻
+# Hey, welcome! 👋🏻
 
-I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer with deep expertise in Frontend architecture, AI engineering, and banking. I lead teams to deliver scalable, mission-critical platforms and high-impact digital products.
+I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. I'm passionate about leading teams to deliver scalable, mission-critical, and high-impact banking platforms and AI products.
 
 ### Featured Projects
 
 <table>
   <tr>
-    <td width="80" align="center" valign="middle">
+    <td width="33.333%">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <img src="https://aspiral.app/icon-gray.svg?v=4" height="64" width="64" alt="Aspiral">
       </a>
     </td>
-    <td valign="middle">
-      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Aspiral</b>
-      </a>
-      <p>Open-source AI assistant for a free and decentralized Web.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="80" align="center" valign="middle">
+    <td width="33.333%">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
       </a>
     </td>
-    <td valign="middle">
-      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Lucas Maués</b>
-      </a>
-      <p>My portfolio featuring work, social links, mentorship, and free web tools.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="80" align="center" valign="middle">
+    <td width="33.333%">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <img src="https://talito.com.br/icon.svg?v=4" height="64" width="64" alt="Talito">
       </a>
     </td>
-    <td valign="middle">
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Aspiral</b>
+      </a>
+      <p>Assistant to search and discover content across the Web and AI.</p>
+    </td>
+    <td valign="top">
+      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Lucas Maués</b>
+      </a>
+      <p>My portfolio featuring work, contact, mentorship, products, and tools.</p>
+    </td>
+    <td valign="top">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Talito</b>
       </a>
@@ -51,7 +49,7 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer w
 - **[Banco Bmg](https://www.bancobmg.com.br/?utm_source=lucasmaues.com)** — Banking products platform processing millions of BRL in daily transactions.
 - **[Globo](https://www.globo.com/?utm_source=lucasmaues.com)** — Web accessibility architecture for Brazil’s largest content portal, serving millions of daily users.
 - **[act digital](https://actdigital.com/?utm_source=lucasmaues.com)** — Frontend engineering and architecture consulting for enterprise digital products.
-- **[Younner](https://younner.com/?utm_source=lucasmaues.com)** — Scalable multi-tenant e-commerce SaaS platform.
+- **[Younner](https://younner.com/?utm_source=lucasmaues.com)** — Scalable multi-tenant E-commerce SaaS platform.
 
 ### Community
 
