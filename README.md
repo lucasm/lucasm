@@ -1,16 +1,10 @@
-# Hey, welcome! 👋🏻
+Hey, welcome! 👋🏻
 
-I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. Leading teams in building scalable AI products and platforms.
 
 ### Featured Projects
 
 <table>
   <tr>
-    <td width="33.333%">
-      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://aspiral.app/icon-gray.svg?v=4" height="64" width="64" alt="Aspiral">
-      </a>
-    </td>
     <td width="33.333%">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
@@ -21,14 +15,13 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. 
         <img src="https://talito.com.br/icon.svg?v=4" height="64" width="64" alt="Talito">
       </a>
     </td>
+    <td width="33.333%">
+      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <img src="https://aspiral.app/icon-gray.svg?v=4" height="64" width="64" alt="Aspiral">
+      </a>
+    </td>
   </tr>
   <tr>
-    <td valign="top">
-      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Aspiral</b>
-      </a>
-      <p>Assistant to search and discover content across the Web and AI.</p>
-    </td>
     <td valign="top">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Lucas Maués</b>
@@ -40,6 +33,12 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. 
         <b>Talito</b>
       </a>
       <p>AI financial platform for Brazilian B2C and B2B ecosystems.</p>
+    </td>
+    <td valign="top">
+      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
+        <b>Aspiral</b>
+      </a>
+      <p>Open source assistant to search and discover content across the Web and AI.</p>
     </td>
   </tr>
 </table>
@@ -57,4 +56,4 @@ I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. 
 - **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
 - **[DEV Community](https://dev.to/lucasm/)** — Technical writer; awarded the "Top JavaScript Author" badge (2023).
 
-**Note:** For contractual reasons, my GitHub profile highlights only open-source and public projects.
+**Note:** For contractual reasons, my GitHub profile highlights only open source and public projects.
