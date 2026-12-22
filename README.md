@@ -1,6 +1,6 @@
 # Hey, welcome! 👋🏻
 
-I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. I'm passionate about leading teams to deliver scalable, mission-critical, and high-impact banking platforms and AI products.
+I'm Lucas Maués, a Brazilian Founder, Tech Lead, and Senior Software Engineer. Leading teams in building scalable AI products and platforms.
 
 ### Featured Projects
 
