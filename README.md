@@ -1,6 +1,3 @@
-Hey, welcome! 👋🏻
-
-
 ### Featured Projects
 
 <table>
