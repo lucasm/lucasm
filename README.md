@@ -35,7 +35,7 @@
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Aspiral</b>
       </a>
-      <p>Open source assistant to search and discover content across the Web and AI.</p>
+      <p>Open source assistant to search and discover across the Web and AI.</p>
     </td>
   </tr>
 </table>
