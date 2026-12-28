@@ -29,13 +29,13 @@
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Talito</b>
       </a>
-      <p>AI financial platform for Brazilian B2C and B2B ecosystems.</p>
+      <p>AI financial intelligence platform for B2C, B2B, and B2G in Brazil.</p>
     </td>
     <td valign="top">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
         <b>Aspiral</b>
       </a>
-      <p>Open source assistant to search and discover across the Web and AI.</p>
+      <p>Open source portal to search and discover content across the Web and AI.</p>
     </td>
   </tr>
 </table>
