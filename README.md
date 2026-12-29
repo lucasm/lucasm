@@ -1,56 +1,40 @@
-### Featured Projects
+## Lucas Maués
+
+Tech Lead, Senior Software Engineer, Frontend Architecture, AI Engineering, Open-Source Contributor.
+
+Working on banking, building AI products and platforms — services that reach millions of users and power millions in BRL transactions every day.
 
 <table>
   <tr>
-    <td width="33.333%">
+    <td width="96" align="center" valign="middle">
       <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://lucasmaues.com/icon.svg?v=4" height="64" width="64" alt="Lucas Maués">
+        <img src="https://lucasmaues.com/icon.svg?v=4" height="80" width="80" alt="Lucas Maués">
       </a>
     </td>
-    <td width="33.333%">
-      <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://talito.com.br/icon.svg?v=4" height="64" width="64" alt="Talito">
-      </a>
-    </td>
-    <td width="33.333%">
-      <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <img src="https://aspiral.app/icon-gray.svg?v=4" height="64" width="64" alt="Aspiral">
-      </a>
+    <td valign="middle">
+      <b>Lucas Maués</b> — Portfolio, mentorship, shop, skills and tools.
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <a href="https://lucasmaues.com/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Lucas Maués</b>
-      </a>
-      <p>My portfolio featuring work, contact, mentorship, products, and tools.</p>
-    </td>
-    <td valign="top">
+    <td width="96" align="center" valign="middle">
       <a href="https://talito.com.br/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Talito</b>
+        <img src="https://talito.com.br/icon.svg?v=4" height="80" width="80" alt="Talito">
       </a>
-      <p>AI financial intelligence platform for B2C, B2B, and B2G in Brazil.</p>
     </td>
-    <td valign="top">
+    <td valign="middle">
+      <b>Talito</b> — AI financial intelligence platform in Brazil.
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="middle">
       <a href="https://aspiral.app/?utm_source=github" target="_blank" rel="noopener noreferrer">
-        <b>Aspiral</b>
+        <img src="https://aspiral.app/icon-gray.svg?v=4" height="80" width="80" alt="Aspiral">
       </a>
-      <p>Open source portal to search and discover content across the Web and AI.</p>
+    </td>
+    <td valign="middle">
+      <b>Aspiral</b> — Open-source web and AI search portal.
     </td>
   </tr>
 </table>
 
-### Enterprise Experience
-
-- **[Banco Bmg](https://www.bancobmg.com.br/?utm_source=lucasmaues.com)** — Banking products platform processing millions of BRL in daily transactions.
-- **[Globo](https://www.globo.com/?utm_source=lucasmaues.com)** — Web accessibility architecture for Brazil’s largest content portal, serving millions of daily users.
-- **[act digital](https://actdigital.com/?utm_source=lucasmaues.com)** — Frontend engineering and architecture consulting for enterprise digital products.
-- **[Younner](https://younner.com/?utm_source=lucasmaues.com)** — Scalable multi-tenant E-commerce SaaS platform.
-
-### Community
-
-- **[MDN Web Docs](https://github.com/mdn/)** — Contributor to HTML, CSS, JavaScript, and Web APIs documentation.
-- **[Microsoft Open Source](https://github.com/microsoft/)** — Contributor to AI documentation.
-- **[DEV Community](https://dev.to/lucasm/)** — Technical writer; awarded the "Top JavaScript Author" badge (2023).
-
-**Note:** For contractual reasons, my GitHub profile highlights only open source and public projects.
+<sub>For contractual reasons, this profile highlights only public and open-source projects on GitHub.</sub>
